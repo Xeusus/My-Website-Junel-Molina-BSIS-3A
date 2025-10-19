@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junel Molina - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.css">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+    <!-- Intro Screen -->
+    <div id="intro-screen">
+        <!-- Nebula Background -->
+        <div class="nebula nebula-1"></div>
+        <div class="nebula nebula-2"></div>
+        <div class="nebula nebula-3"></div>
+        
+        <!-- Celestial Bodies -->
+        <div class="celestial-body planet"></div>
+        <div class="celestial-body moon"></div>
+        
+        <!-- Stars -->
+        <div class="intro-stars" id="intro-stars"></div>
+        
+        <!-- Content -->
+        <div class="intro-content">
+            <div class="intro-logo">Junel's Portfolio</div>
+            <p class="intro-tagline">Welcome To My Universe</p>
+            
+            <div class="orbit-container">
+                <button class="enter-btn" id="enter-btn">
+                    <i class="fas fa-rocket"></i> Enter Portfolio
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content">
+        <div class="shooting-stars" id="shooting-stars"></div>
+        
+        <header>
+            <div class="logo">Junel's<span> Portfolio</span></div>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="cta-btn">Get in Touch</a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </header>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-tag">WELCOME TO MY PORTFOLIO</div>
+                <h1>Shape the Future with Creative Design</h1>
+                <span class="role"></span>
+                <p class="typewriter" id="typewriter"></p>
+                <a href="#portfolio" class="cta-btn">View My Work</a>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="junel-pogiheheh.jpg" alt="Your Name">
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-section scroll-reveal" id="portfolio">
+            <div class="section-header">
+                <h2>My Portfolio</h2>
+                <p>A showcase of my latest projects and creative work</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-card" data-project='{"title": "Salazar Cottages", "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam earum expedita, rerum tempore eum iste accusantium necessitatibus animi impedit quasi ipsa quas optio sed laboriosam nostrum officia praesentium mollitia rem.", "tags": ["Web Design", "UI/UX"], "image": "project2.png"}'>
+                    <div class="portfolio-card-image">
+                        <img src="project2.png" alt="Salazar Cottages">
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>Salazar Cottages</h3>
+                        <p>Salazar Cottages is your dedicated online portal for discovering a peaceful retreat where you can "Enjoy memorable moments with us and your loved ones!"</p>
+                        <span class="portfolio-tag">Web Design</span>
+                        <span class="portfolio-tag">UI/UX</span>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-project='{"title": "Reilon Car Website", "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad, iste quisquam rerum tempore voluptates blanditiis eaque quos quo tempora aspernatur exercitationem, laborum ipsum, mollitia ea sed voluptatum in. Optio, maxime.", "tags": ["Web Design", "JavaScript"], "image": "project1.png"}'>
+                    <div class="portfolio-card-image">
+                        <img src="project1.png" alt="Reilon Car Website">
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>Reilon Car Website</h3>
+                        <p>"At Reilon, we take pride in offering a wide range of premium car accessories and professional services to enhance your driving experience and keep your vehicle in top condition."</p>
+                        <span class="portfolio-tag">Web Design</span>
+                        <span class="portfolio-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-project='{"title": "Manguisoc National High School (SISP)", "description": "On Process", "tags": ["Web Design", "JavaScript", "Database"], "image": "project3.png"}'>
+                    <div class="portfolio-card-image">
+                        <img src="project3.png" alt="Manguisoc National High School (SISP)">
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>Manguisoc National High School (SISP)</h3>
+                        <p>On Process</p>
+                        <span class="portfolio-tag">Web Design</span>
+                        <span class="portfolio-tag">JavaScript</span>
+                        <span class="portfolio-tag">Database</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="project-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <img id="modal-image" src="" alt="">
+                    <div id="modal-text">
+                        <h2 id="modal-title"></h2>
+                        <p id="modal-description"></p>
+                        <div id="modal-tags"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>I'm a passionate designer and developer dedicated to creating beautiful and functional digital experiences. With a keen eye for detail and a love for innovation, I transform ideas into reality.</p>
+                <p>My expertise spans across web design, development, and creative problem-solving. I'm always eager to take on new challenges and push the boundaries of what's possible.</p>
+            </div>
+            <div style="margin-top: 2rem; text-align: center;">
+                <a href="Resume.pdf" target="_blank" class="resume-btn" id="open-resume-btn">
+    <i class="fas fa-file-pdf"></i> View My Resume
+</a>
+            </div>
+
+            <div id="resume-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="resume-close">&times;</span>
+        <div id="resume-header" class="resume-header">
+            <h2>My Resume</h2>
+            <div class="resume-actions">
+                <a href="Resume.pdf" target="_blank" class="resume-btn" id="open-resume-btn">
+                    <i class="fas fa-file-pdf"></i> View My Resume
+                </a>
+            </div>
+        </div>
+        <div id="resume-viewer" class="resume-viewer">
+            <embed id="resume-embed" src="Resume.pdf" type="application/pdf" />
+        </div>
+        <div id="resume-viewer" class="resume-viewer" style="height: 800px; width: 100%;">
+            <iframe 
+    id="resume-iframe" 
+    src="Resume.pdf" 
+    type="application/pdf"
+    style="width: 100%; height: 100%; border: none;"> 
+</iframe>
+        </div>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <div class="skills-grid-section">
+            <h3>My Skills</h3>
+            <div class="grid-container">
+                <div class="skill-row">
+                    <div class="skill-card html">
+                        <h4>HTML</h4>
+                        <i class="fab fa-html5"></i>
+                        <p>Markup language for structuring web content.</p>
+                    </div>
+                    <div class="skill-card css">
+                        <h4>CSS</h4>
+                        <i class="fab fa-css3-alt"></i>
+                        <p>Styles and layouts web content visually.</p>
+                    </div>
+                    <div class="skill-card javascript">
+                        <h4>JavaScript</h4>
+                        <i class="fab fa-js-square"></i>
+                        <p>Adds dynamic interactivity to websites.</p>
+                    </div>
+                </div>
+                <div class="row-divider"></div>
+
+                <div class="skill-row">
+                    <div class="skill-card java">
+                        <h4>Java</h4>
+                        <i class="fab fa-java"></i>
+                        <p>Object-oriented language for robust apps.</p>
+                    </div>
+                    <div class="skill-card mysql">
+                        <h4>MySQL</h4>
+                        <i class="fas fa-database"></i>
+                        <p>Relational database for data management.</p>
+                    </div>
+                    <div class="skill-card python">
+                        <h4>Python</h4>
+                        <i class="fab fa-python"></i>
+                        <p>Versatile language for scripting and AI.</p>
+                    </div>
+                </div>
+                <div class="row-divider"></div>
+
+                <div class="skill-row">
+                    <div class="skill-card php">
+                        <h4>PHP</h4>
+                        <i class="fab fa-php"></i>
+                        <p>Server-side scripting for web development.</p>
+                    </div>
+                    <div class="skill-card figma">
+                        <h4>Figma</h4>
+                        <i class="fab fa-figma"></i>
+                        <p>Collaborative tool for UI/UX design.</p>
+                    </div>
+                    <div class="skill-card canva">
+                        <h4>Canva</h4>
+                        <i class="fas fa-palette"></i>
+                        <p>Easy graphic design for visuals and marketing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="contact-section" id="contact">
+            <div class="contact-wrapper">
+                <div class="contact-content">
+                    <div class="section-header">
+                        <img src="moonman.png" alt="Cute cat developer" class="cat-header">
+                        <div class="header-text">
+                            <h2>Get In Touch</h2>
+                            <p>Let's work together on your next project</p>
+                        </div>
+                        <div class="speech-bubble-header">
+                            <p>Hello! Let's chat!</p>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Jun<span style="color: #3498db;">el</span>.</h3>
+                    <p>Creating beautiful digital experiences through design and code.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Xeusus" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://x.com/PhJunel" target="_blank" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.instagram.com/junel.molina.96/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#home">Home</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: junelmolina123@gmail.com</p>
+                    <p>Phone: +639671404594</p>
+                    <p>Location: Manguisoc Mercedes Cam. Norte, Philippines</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Junel Molina. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+    </div>
+</div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
